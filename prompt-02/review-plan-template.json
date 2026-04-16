@@ -1,0 +1,13 @@
+{
+  "total_files": 0,
+  "total_lines": 0,
+  "threshold_exceeded": false,
+  "units": [
+    {
+      "id": "unit-1",
+      "label": "",
+      "files": [],
+      "status": "pending"
+    }
+  ]
+}

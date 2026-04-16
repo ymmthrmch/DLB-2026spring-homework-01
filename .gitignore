@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Local Claude Code overrides and temporary data
+.claude/settings.local.json
+.claude/tmp/

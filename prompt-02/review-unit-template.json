@@ -1,0 +1,14 @@
+{
+  "items_checked": [],
+  "findings": [
+    {
+      "item": "A",
+      "file_line": "",
+      "problem": "",
+      "impact": "",
+      "fix_proposal": "",
+      "actual_fix": "",
+      "status": "pending"
+    }
+  ]
+}
